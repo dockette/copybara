@@ -18,7 +18,7 @@ weekly snapshot jar, as upstream recommends.
 
 ## Features
 
-- Copybara `v20260921` (weekly snapshot)
+- Copybara `v20261221` (weekly snapshot)
 - Java 25, git, Mercurial, Quilt, OpenSSH client, buildifier, buildozer
 - Same `COPYBARA_*` environment variables as the upstream Docker wrapper
 - Default command is `copybara migrate copy.bara.sky`; your config file must be inside `/usr/src/app`
@@ -62,12 +62,12 @@ docker run --rm -it \
 
 | Version | Release |
 |---------|---------|
-| `dockette/copybara:v20260921-YYYY.MM.DD` | release `YYYY.MM.DD`; pin this one |
-| `dockette/copybara:v20260921` | latest release |
+| `dockette/copybara:v20261221-YYYY.MM.DD` | release `YYYY.MM.DD`; pin this one |
+| `dockette/copybara:v20261221` | latest release |
 | `dockette/copybara:YYYY.MM.DD` | release `YYYY.MM.DD` |
 | `dockette/copybara:latest` | latest build of `master` |
 
-All versions ship Copybara `v20260921`. Releases are listed on [GitHub](https://github.com/dockette/copybara/releases).
+All versions ship Copybara `v20261221`. Releases are listed on [GitHub](https://github.com/dockette/copybara/releases).
 To upgrade Copybara, change `COPYBARA_VERSION` and `COPYBARA_SHA256` in `latest/Dockerfile` and `VERSION`.
 
 ## Development
