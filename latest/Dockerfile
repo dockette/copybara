@@ -5,8 +5,8 @@ RUN go install github.com/bazelbuild/buildtools/buildozer@latest \
 
 FROM eclipse-temurin:25-jre-noble
 
-ARG COPYBARA_VERSION=v20260921
-ARG COPYBARA_SHA256=3b9307e9751710f2b04422e108ccc3667b9671eb73e91ea264f5f3baaae2f771
+ARG COPYBARA_VERSION=v20261221
+ARG COPYBARA_SHA256=d3ae64cdd38c9e058d8f3795613ac2ba0de2efc59a8f03745a83bd028c71bc8c
 
 RUN apt-get update && \
     DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y \
